@@ -19,6 +19,7 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.2 | 2026-12-04 | Datei nach Namensschema auf 005 umbenannt. |
 | 1.1 | 2026-12-04 | Inhaltsverzeichnis und Nummerierung nach Dokument-Standard erzeugt. |
 | 1.0 | 2026-12-04 | Datei angelegt: Prüfpunkte der vier Aufgaben und der Abgabe zusammengeführt. |
 
