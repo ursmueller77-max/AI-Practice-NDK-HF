@@ -16,8 +16,8 @@ Zielgruppe, dokumentiertem Stand und Leseweg steht in
 |---|---|---|---|
 | 04.12.2026 | 001 | [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md) | Systembeschreibung: Aufbau, Bestandteile, Wasserweg, Steuerung, Wetteranbindung, Protokolle, Daten und Grenzen |
 | 04.12.2026 | 002 | [20261204_002_README.md](20261204_002_README.md) | Einstieg: Zweck, Zielgruppe, dokumentierter Stand, Leseweg, Ablauf Git und Abgabe |
-| 04.12.2026 | 003 | [berichte/20261204_003_Vorfall-01.md](berichte/20261204_003_Vorfall-01.md) | Vorfallbericht: Beobachtungen, Protokollauszug C1, Schlussfolgerungen, offene Fragen |
-| 04.12.2026 | 004 | [entscheidungen/20261204_004_ADR-001.md](entscheidungen/20261204_004_ADR-001.md) | Architekturentscheid zur Wetterregel |
+| 04.12.2026 | 003 | [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) | Vorfallbericht: Beobachtungen, Protokollauszug C1, Schlussfolgerungen, offene Fragen |
+| 04.12.2026 | 004 | [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) | Architekturentscheid zur Wetterregel |
 
 <a id="2-namensschema"></a>
 ## 2 Namensschema

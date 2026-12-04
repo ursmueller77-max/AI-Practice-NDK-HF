@@ -61,5 +61,5 @@ als Vermutung kennzeichnen.
 ## 7 Verweise
 
 - Systembeschreibung, Abschnitt Protokolle und Beobachtungen:
-  [../20261204_001_Systembeschreibung.md](../20261204_001_Systembeschreibung.md)
-- Einstieg: [../20261204_002_README.md](../20261204_002_README.md)
+  [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md)
+- Einstieg: [20261204_002_README.md](20261204_002_README.md)

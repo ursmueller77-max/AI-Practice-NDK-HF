@@ -17,7 +17,7 @@
 > **Stand:** 04. Dezember 2026 (Gerüst)
 >
 > **Grundlage:** Unterlage «Vorgaben für die Wetterregel», die Ausgangslage und der
-> Vorfallbericht [../berichte/20261204_003_Vorfall-01.md](../berichte/20261204_003_Vorfall-01.md). Die Vorgaben liegen noch
+> Vorfallbericht [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md). Die Vorgaben liegen noch
 > nicht vor.
 >
 > **Bearbeitungsstand:** Die geforderten Abschnitte stehen. Möglichkeiten, Entscheid und
@@ -83,6 +83,6 @@ gehören nicht zu dieser Entscheidung.
 ## 8 Verweise
 
 - Systembeschreibung, Abschnitt Wetteranbindung und Zeitprogramm:
-  [../20261204_001_Systembeschreibung.md](../20261204_001_Systembeschreibung.md)
-- Vorfallbericht: [../berichte/20261204_003_Vorfall-01.md](../berichte/20261204_003_Vorfall-01.md)
-- Einstieg: [../20261204_002_README.md](../20261204_002_README.md)
+  [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md)
+- Vorfallbericht: [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md)
+- Einstieg: [20261204_002_README.md](20261204_002_README.md)

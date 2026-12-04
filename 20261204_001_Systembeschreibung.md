@@ -66,7 +66,7 @@ Ausgangslage zu übernehmen.
 <a id="7-wetteranbindung-und-zeitprogramm"></a>
 ## 7 Wetteranbindung und Zeitprogramm
 
-Der neue Stand nach [entscheidungen/20261204_004_ADR-001.md](entscheidungen/20261204_004_ADR-001.md) ist hier vom bisherigen
+Der neue Stand nach [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) ist hier vom bisherigen
 Zeitprogramm klar zu unterscheiden. Drei Punkte sind zu beschreiben:
 
 - **Neue Wetteranbindung — Offen:** welche Wetterangaben woher kommen und ab wann sie gelten.
@@ -82,7 +82,7 @@ dieses Abschnitts wieder deckungsgleich mit dem ADR.
 
 **Offen:** Art und Ort der Protokollierung sowie die Grenze zwischen belegbaren Gerätebefehlen
 und Beobachtungen vor Ort sind zu beschreiben. Siehe auch
-[berichte/20261204_003_Vorfall-01.md](berichte/20261204_003_Vorfall-01.md).
+[20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md).
 
 <a id="9-daten-und-grenzen"></a>
 ## 9 Daten und Grenzen
@@ -92,7 +92,7 @@ und Beobachtungen vor Ort sind zu beschreiben. Siehe auch
 <a id="10-entscheide"></a>
 ## 10 Entscheide
 
-- [entscheidungen/20261204_004_ADR-001.md](entscheidungen/20261204_004_ADR-001.md) — Wetterregel für die geplanten Läufe.
+- [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) — Wetterregel für die geplanten Läufe.
 
 <a id="11-selbstkontrolle-aufgabe-1"></a>
 ## 11 Selbstkontrolle (Aufgabe 1)
