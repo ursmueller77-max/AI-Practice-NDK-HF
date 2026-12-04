@@ -5,7 +5,7 @@ Verbindliche Arbeitsanweisung für die KI: In jedem Chat und bei jeder Anweisung
 
 ## Pflichtlektüre vor der Arbeit
 
-1. `specifications/Engineering-KI Anweisung/20261014-002-KI Chat und Dokumenten-Umgang.md`
+1. `20261014-002-KI Chat und Dokumenten-Umgang.md`
    (Antwortverhalten im Chat, Umgang mit Dokumenten).
 2. Je nach Aufgabe zusätzlich die betroffenen Dokumente unter `specifications/`
    (Richtlinien, Strukturen, Use Cases) vollständig lesen.
