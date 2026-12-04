@@ -14,14 +14,14 @@
 - [10 Protokolle und Beobachtungen](#10-protokolle-und-beobachtungen)
 - [11 Daten und Grenzen](#11-daten-und-grenzen)
 - [12 Entscheide](#12-entscheide)
-- [13 Selbstkontrolle (Aufgabe 1)](#13-selbstkontrolle-aufgabe-1)
-- [14 Quellen](#14-quellen)
+- [13 Quellen](#13-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 | 1.1 | 2026-12-04 | Kapitel Änderungsprotokoll, Ziel und Quellen ergänzt; Inhaltsverzeichnis nachgeführt. |
 | 1.0 | 2026-12-04 | Dokument nach Dokument-Standard angelegt. |
 
@@ -109,20 +109,10 @@ und Beobachtungen vor Ort sind zu beschreiben. Siehe auch
 
 - [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) — Wetterregel für die geplanten Läufe.
 
-<a id="13-selbstkontrolle-aufgabe-1"></a>
-## 13 Selbstkontrolle (Aufgabe 1)
+Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 1.
 
-- [ ] Alle für das Systemverständnis wichtigen Informationen aus dem Prosa-Text sind enthalten.
-- [ ] Der Aufbau des Systems, die Aufgaben seiner Bestandteile und deren Zusammenspiel sind klar
-      beschrieben – einschliesslich des Wasserwegs, der Steuerung sowie des automatischen und
-      manuellen Betriebs.
-- [ ] Gerätprotokoll, Beobachtungen und Grenzen der vorhandenen Daten sind klar unterscheidbar.
-- [ ] Dokumentstand, Zahlen, Zeiten und Kennungen stimmen mit der Quelle überein.
-- [ ] Die Beschreibung enthält keine erfundenen Funktionen oder Aussagen ohne Belege.
-- [ ] Die Markdown-Vorschau ist übersichtlich und gut lesbar.
-
-<a id="14-quellen"></a>
-## 14 Quellen
+<a id="13-quellen"></a>
+## 13 Quellen
 
 - Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
 - «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1» — **liegt noch nicht

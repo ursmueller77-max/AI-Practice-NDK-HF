@@ -9,15 +9,15 @@
 - [5 Protokollauszug des Controllers C1](#5-protokollauszug-des-controllers-c1)
 - [6 Schlussfolgerungen mit Begründung](#6-schlussfolgerungen-mit-begründung)
 - [7 Offene Fragen und nicht belegte Vermutungen](#7-offene-fragen-und-nicht-belegte-vermutungen)
-- [8 Selbstkontrolle (Aufgabe 3)](#8-selbstkontrolle-aufgabe-3)
-- [9 Verweise](#9-verweise)
-- [10 Quellen](#10-quellen)
+- [8 Verweise](#8-verweise)
+- [9 Quellen](#9-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 | 1.1 | 2026-12-04 | Kapitel Änderungsprotokoll, Ziel und Quellen ergänzt; Inhaltsverzeichnis nachgeführt. |
 | 1.0 | 2026-12-04 | Dokument nach Dokument-Standard angelegt. |
 
@@ -65,23 +65,17 @@ Beobachtung) und wie sicher sie ist. Nachgewiesene Folgen von möglichen Folgen 
 **Offen:** Fragen sammeln, die der Protokollauszug nicht beantwortet, und Vermutungen ausdrücklich
 als Vermutung kennzeichnen.
 
-<a id="8-selbstkontrolle-aufgabe-3"></a>
-## 8 Selbstkontrolle (Aufgabe 3)
+Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 3.
 
-- [ ] Beobachtungen, Gerätebefehle, Schlussfolgerungen und offene Fragen sind getrennt.
-- [ ] Der tatsächliche Protokollauszug ist vollständig enthalten.
-- [ ] Nachgewiesene Folgen und Vermutungen sind klar voneinander getrennt.
-- [ ] Der Bericht ist über die Dokumentation auffindbar, und die relativen Links funktionieren.
-
-<a id="9-verweise"></a>
-## 9 Verweise
+<a id="8-verweise"></a>
+## 8 Verweise
 
 - Systembeschreibung, Abschnitt Protokolle und Beobachtungen:
   [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md)
 - Einstieg: [README.md](README.md)
 
-<a id="10-quellen"></a>
-## 10 Quellen
+<a id="9-quellen"></a>
+## 9 Quellen
 
 - Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
 - Unterlage «Regenvorfall» mit Vorfallnotiz und Geräteprotokollauszug — **liegt noch nicht vor**.

@@ -1,4 +1,4 @@
-# Selbstkontrolle — Abend 1 Markdown
+# Aufgabe und Selbstkontrolle — Abend 1 Markdown
 
 ## Inhaltsverzeichnis
 
@@ -19,9 +19,9 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.3 | 2026-12-04 | Titel angepasst; Kapitel Selbstkontrolle der übrigen Dokumente hierher übernommen. |
 | 1.2 | 2026-12-04 | Datei nach Namensschema auf 005 umbenannt. |
 | 1.1 | 2026-12-04 | Inhaltsverzeichnis und Nummerierung nach Dokument-Standard erzeugt. |
-| 1.0 | 2026-12-04 | Datei angelegt: Prüfpunkte der vier Aufgaben und der Abgabe zusammengeführt. |
 
 <a id="2-status"></a>
 ## 2 Status

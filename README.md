@@ -11,16 +11,16 @@
 - [7 Leseweg](#7-leseweg)
 - [8 Lokal lesen und prüfen](#8-lokal-lesen-und-prüfen)
 - [9 Abschluss Abend 1 — Repository und Abgabe](#9-abschluss-abend-1--repository-und-abgabe)
-- [10 Selbstkontrolle (Aufgabe 2)](#10-selbstkontrolle-aufgabe-2)
-- [11 Offene Punkte](#11-offene-punkte)
-- [12 Hinweis zur Form](#12-hinweis-zur-form)
-- [13 Quellen](#13-quellen)
+- [10 Offene Punkte](#10-offene-punkte)
+- [11 Hinweis zur Form](#11-hinweis-zur-form)
+- [12 Quellen](#12-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 | 1.1 | 2026-12-04 | Kapitel Änderungsprotokoll, Ziel und Quellen ergänzt; Inhaltsverzeichnis nachgeführt. |
 | 1.0 | 2026-12-04 | Dokument nach Dokument-Standard angelegt. |
 
@@ -144,19 +144,10 @@ Anlagenzustand und die getroffenen Entscheide nachvollziehen müssen.
 eintragen. Ein Link zum Profil genügt nicht. Das Repository muss zugänglich sein, zum Beispiel
 öffentlich freigegeben.
 
-<a id="10-selbstkontrolle-aufgabe-2"></a>
-## 10 Selbstkontrolle (Aufgabe 2)
+Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
 
-- [ ] Die README nennt Zielgruppe, Zweck und dokumentierten Stand.
-- [ ] Die README ermöglicht einen schnellen Einstieg, fasst die wichtigsten Informationen zusammen
-      und verlinkt ausführliche Details.
-- [ ] Der relative Link zur Systembeschreibung funktioniert.
-- [ ] Die README erklärt, wie die Dateien lokal gelesen werden und wo weitere Dokumente später zu
-      finden sind.
-- [ ] Alle Angaben sind nachvollziehbar und belegt.
-
-<a id="11-offene-punkte"></a>
-## 11 Offene Punkte
+<a id="10-offene-punkte"></a>
+## 10 Offene Punkte
 
 - Alle drei Unterlagen fehlen noch: «Ausgangslage — Systembeschreibung des Gartencenters,
   Aussenbereich 1», «Regenvorfall» und «Vorgaben für die Wetterregel». Ohne sie bleiben die
@@ -165,8 +156,8 @@ eintragen. Ein Link zum Profil genügt nicht. Das Repository muss zugänglich se
   übernehmen, nicht zu erfinden.
 - Die Zusammenfassung oben wird erst nach dem Füllen der Systembeschreibung aussagekräftig.
 
-<a id="12-hinweis-zur-form"></a>
-## 12 Hinweis zur Form
+<a id="11-hinweis-zur-form"></a>
+## 11 Hinweis zur Form
 
 Der Arbeitsauftrag verlangt relative Links zwischen README, Systembeschreibung, Bericht und ADR.
 Diese Vorgabe steht in Spannung zur internen Regel «keine Verweise und Links in Dokumenten».
@@ -177,7 +168,7 @@ sie ohne Präfix (`README.md`, `systembeschreibung.md`, `berichte/vorfall-01.md`
 `entscheidungen/ADR-001.md`). Zuordnung und Inhalt sind unverändert; die schlichte `README.md` im
 gleichen Ordner verweist auf `README.md`.
 
-<a id="13-quellen"></a>
-## 13 Quellen
+<a id="12-quellen"></a>
+## 12 Quellen
 
 - Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
