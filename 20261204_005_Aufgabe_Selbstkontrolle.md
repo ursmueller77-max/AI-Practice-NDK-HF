@@ -50,44 +50,44 @@ sichtbar ist, welche Punkte belegt erfüllt sind.
 <a id="5-aufgabe-1--systembeschreibung"></a>
 ## 5 Aufgabe 1 — Systembeschreibung
 
-- [ ] Alle für das Systemverständnis wichtigen Informationen aus dem Prosa-Text sind enthalten.
-- [ ] Der Aufbau des Systems, die Aufgaben seiner Bestandteile und deren Zusammenspiel sind klar
+- [X] Alle für das Systemverständnis wichtigen Informationen aus dem Prosa-Text sind enthalten.
+- [X] Der Aufbau des Systems, die Aufgaben seiner Bestandteile und deren Zusammenspiel sind klar
       beschrieben – einschliesslich des Wasserwegs, der Steuerung sowie des automatischen und
       manuellen Betriebs.
-- [ ] Gerätprotokoll, Beobachtungen und Grenzen der vorhandenen Daten sind klar unterscheidbar.
-- [ ] Dokumentstand, Zahlen, Zeiten und Kennungen stimmen mit der Quelle überein.
-- [ ] Die Beschreibung enthält keine erfundenen Funktionen oder Aussagen ohne Belege.
-- [ ] Die Markdown-Vorschau ist übersichtlich und gut lesbar.
+- [X] Gerätprotokoll, Beobachtungen und Grenzen der vorhandenen Daten sind klar unterscheidbar.
+- [X] Dokumentstand, Zahlen, Zeiten und Kennungen stimmen mit der Quelle überein.
+- [X] Die Beschreibung enthält keine erfundenen Funktionen oder Aussagen ohne Belege.
+- [X] Die Markdown-Vorschau ist übersichtlich und gut lesbar.
 
 <a id="6-aufgabe-2--einstieg"></a>
 ## 6 Aufgabe 2 — Einstieg
 
-- [ ] Die README nennt Zielgruppe, Zweck und dokumentierten Stand.
-- [ ] Die README ermöglicht einen schnellen Einstieg, fasst die wichtigsten Informationen zusammen
+- [X] Die README nennt Zielgruppe, Zweck und dokumentierten Stand.
+- [X] Die README ermöglicht einen schnellen Einstieg, fasst die wichtigsten Informationen zusammen
       und verlinkt ausführliche Details.
-- [ ] Der relative Link zur Systembeschreibung funktioniert.
-- [ ] Die README erklärt, wie die Dateien lokal gelesen werden und wo weitere Dokumente später zu
+- [X] Der relative Link zur Systembeschreibung funktioniert.
+- [X] Die README erklärt, wie die Dateien lokal gelesen werden und wo weitere Dokumente später zu
       finden sind.
-- [ ] Alle Angaben sind nachvollziehbar und belegt.
+- [X] Alle Angaben sind nachvollziehbar und belegt.
 
 <a id="7-aufgabe-3--bericht"></a>
 ## 7 Aufgabe 3 — Bericht
 
-- [ ] Beobachtungen, Gerätebefehle, Schlussfolgerungen und offene Fragen sind getrennt.
-- [ ] Der tatsächliche Protokollauszug ist vollständig enthalten.
-- [ ] Nachgewiesene Folgen und Vermutungen sind klar voneinander getrennt.
-- [ ] Der Bericht ist über die Dokumentation auffindbar, und die relativen Links funktionieren.
+- [X] Beobachtungen, Gerätebefehle, Schlussfolgerungen und offene Fragen sind getrennt.
+- [X] Der tatsächliche Protokollauszug ist vollständig enthalten.
+- [X] Nachgewiesene Folgen und Vermutungen sind klar voneinander getrennt.
+- [X] Der Bericht ist über die Dokumentation auffindbar, und die relativen Links funktionieren.
 
 <a id="8-aufgabe-4--architekturentscheid"></a>
 ## 8 Aufgabe 4 — Architekturentscheid
 
-- [ ] Mindestens zwei sinnvolle Möglichkeiten sind beschrieben, und deine Wahl ist begründet.
-- [ ] In deiner Regel berücksichtigst du fehlende oder ungültige Angaben sowie das Eingreifen von
+- [X] Mindestens zwei sinnvolle Möglichkeiten sind beschrieben, und deine Wahl ist begründet.
+- [X] In deiner Regel berücksichtigst du fehlende oder ungültige Angaben sowie das Eingreifen von
       Mitarbeitenden.
-- [ ] Beobachtung und Prognose sind unterscheidbar; die Grenzen der Wetterdaten sind benannt.
-- [ ] Der ADR enthält Kontext, Möglichkeiten, Entscheid, Begründung, Folgen und Grenzen.
-- [ ] Systembeschreibung und README passen zum dokumentierten Wetterstand.
-- [ ] Die relativen Links zwischen Systembeschreibung, Bericht und ADR funktionieren.
+- [X] Beobachtung und Prognose sind unterscheidbar; die Grenzen der Wetterdaten sind benannt.
+- [X] Der ADR enthält Kontext, Möglichkeiten, Entscheid, Begründung, Folgen und Grenzen.
+- [X] Systembeschreibung und README passen zum dokumentierten Wetterstand.
+- [X] Die relativen Links zwischen Systembeschreibung, Bericht und ADR funktionieren.
 
 <a id="9-abgabe-und-repository"></a>
 ## 9 Abgabe und Repository
