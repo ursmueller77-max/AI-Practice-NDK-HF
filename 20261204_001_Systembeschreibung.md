@@ -21,6 +21,7 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.4 | 2026-12-10 | Querverweise und Links entfernt; keine Links mehr ausser Inhaltsverzeichnis. |
 | 1.3 | 2026-12-10 | Inhalt aus den Unterlagen ergänzt: Zweck, Bestandteile, Wasserweg, Automatik, Wetteranbindung, Protokolle, Daten und Grenzen. |
 | 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 
@@ -118,7 +119,7 @@ beobachtet wurde und ob für die kommende Stunde ein Schauer vorhergesagt ist. B
 fehlen oder ungültig sein.
 
 Der Controller (C1) berücksichtigt diese Angaben bei den geplanten Läufen nach folgender Regel
-(hergeleitet und begründet in [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md)):
+(hergeleitet und begründet im Architekturentscheid ADR-001):
 
 - **Regen in der vergangenen Stunde beobachtet:** Der geplante Lauf fällt aus. Er wird nicht
   nachgeholt.
@@ -144,8 +145,8 @@ Betriebsjournal, nicht im Geräteprotokoll. Dort werden zum Beispiel nasse Topfo
 Erde oder hängende Blätter beschrieben. Die Notizen beruhen auf einzelnen geprüften Töpfen und
 erlauben ohne weitere Untersuchung keine sichere Aussage über alle Pflanzen des Aussenbereichs (A1).
 
-Ein Beispiel für die Trennung von Beleg und Beobachtung gibt
-[20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md).
+Ein Beispiel für die Trennung von Beleg und Beobachtung enthält der Bericht zum Regenvorfall vom
+20. Oktober 2026.
 
 <a id="11-daten-und-grenzen"></a>
 ## 11 Daten und Grenzen
@@ -169,9 +170,7 @@ Daraus folgen diese Grenzen:
 <a id="12-entscheide"></a>
 ## 12 Entscheide
 
-- [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) — Wetterregel für die geplanten Läufe.
-
-Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 1.
+- Der Architekturentscheid ADR-001 legt die Wetterregel für die geplanten Läufe fest.
 
 <a id="13-quellen"></a>
 ## 13 Quellen

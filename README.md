@@ -12,14 +12,14 @@
 - [8 Lokal lesen und prüfen](#8-lokal-lesen-und-prüfen)
 - [9 Abschluss Abend 1 — Repository und Abgabe](#9-abschluss-abend-1--repository-und-abgabe)
 - [10 Offene Punkte](#10-offene-punkte)
-- [11 Hinweis zur Form](#11-hinweis-zur-form)
-- [12 Quellen](#12-quellen)
+- [11 Quellen](#11-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.4 | 2026-12-10 | Kapitel Hinweis zur Form entfernt; alle Links ausser Inhaltsverzeichnis entfernt. |
 | 1.3 | 2026-12-10 | Zusammenfassung aus der Systembeschreibung ergänzt; dokumentierter Stand nachgeführt; offene Punkte aktualisiert. |
 | 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 
@@ -75,24 +75,23 @@ Anlagenzustand und die getroffenen Entscheide nachvollziehen müssen.
 
 | Datei | Inhalt | Stand |
 |---|---|---|
-| [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md) | Aufbau des Systems, Bestandteile, Wasserweg, Steuerung, Automatik und Handbetrieb, Wetteranbindung, Protokolle, Daten und Grenzen | erstellt |
-| [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) | Regenvorfall: Beobachtungen, Protokollauszug des Controllers C1, Schlussfolgerungen, offene Fragen | erstellt |
-| [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) | Architekturentscheid zur Wetterregel: Kontext, Möglichkeiten, Entscheid, Begründung, Folgen und Grenzen | erstellt |
-| [20261204_005_Aufgabe_Selbstkontrolle.md](20261204_005_Aufgabe_Selbstkontrolle.md) | Prüfpunkte aller vier Aufgaben und der Abgabe als eine Liste | erstellt |
+| 20261204_001_Systembeschreibung.md | Aufbau des Systems, Bestandteile, Wasserweg, Steuerung, Automatik und Handbetrieb, Wetteranbindung, Protokolle, Daten und Grenzen | erstellt |
+| 20261204_003_Berichte_Vorfall-01.md | Regenvorfall: Beobachtungen, Protokollauszug des Controllers C1, Schlussfolgerungen, offene Fragen | erstellt |
+| 20261204_004_Entscheidungen_ADR-001.md | Architekturentscheid zur Wetterregel: Kontext, Möglichkeiten, Entscheid, Begründung, Folgen und Grenzen | erstellt |
+| 20261204_005_Aufgabe_Selbstkontrolle.md | Prüfpunkte aller vier Aufgaben und der Abgabe als eine Liste | erstellt |
 
 <a id="7-leseweg"></a>
 ## 7 Leseweg
 
 1. **Einstieg:** Diese README nennt Zweck, Zielgruppe und dokumentierten Stand.
-2. **System verstehen:** [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md)
-   enthält die technischen Angaben zum Aufbau und zum Betrieb.
-3. **Vorfall nachvollziehen:** [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md)
-   trennt Beobachtungen, Gerätebefehle, Schlussfolgerungen und offene Fragen. Der
-   [tatsächliche Protokollauszug des Controllers C1](20261204_003_Berichte_Vorfall-01.md#5-protokollauszug-des-controllers-c1)
-   steht dort unverändert im Codeblock.
-4. **Entscheid prüfen:** [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md)
-   begründet die gewählte Wetterregel und benennt ihre Grenzen.
-5. **Prüfen vor der Abgabe:** [20261204_005_Aufgabe_Selbstkontrolle.md](20261204_005_Aufgabe_Selbstkontrolle.md)
+2. **System verstehen:** Die Systembeschreibung enthält die technischen Angaben zum Aufbau und zum
+   Betrieb.
+3. **Vorfall nachvollziehen:** Der Vorfallbericht trennt Beobachtungen, Gerätebefehle,
+   Schlussfolgerungen und offene Fragen. Der tatsächliche Protokollauszug des Controllers C1 steht
+   dort unverändert im Codeblock.
+4. **Entscheid prüfen:** Der Architekturentscheid ADR-001 begründet die gewählte Wetterregel und
+   benennt ihre Grenzen.
+5. **Prüfen vor der Abgabe:** Die Prüfliste zur Selbstkontrolle führt die Prüfpunkte aller Aufgaben.
    führt die Prüfpunkte aller Aufgaben.
 
 <a id="8-lokal-lesen-und-prüfen"></a>
@@ -157,8 +156,6 @@ Anlagenzustand und die getroffenen Entscheide nachvollziehen müssen.
 eintragen. Ein Link zum Profil genügt nicht. Das Repository muss zugänglich sein, zum Beispiel
 öffentlich freigegeben.
 
-Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
-
 <a id="10-offene-punkte"></a>
 ## 10 Offene Punkte
 
@@ -166,23 +163,11 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
   offen.
 - Die Vorfallnotiz nennt weder Regenmenge noch Wassermenge; ein Pflanzenschaden wurde nicht
   untersucht.
-- Die Kästchen in `20261204_005_Aufgabe_Selbstkontrolle.md` sind zu prüfen und abzuhaken.
+- Die Kästchen der Prüfliste sind zu prüfen und abzuhaken.
 - Die URL der Repository-Startseite ist in das Abgabedokument einzutragen.
 
-<a id="11-hinweis-zur-form"></a>
-## 11 Hinweis zur Form
-
-Der Arbeitsauftrag verlangt relative Links zwischen README, Systembeschreibung, Bericht und ADR.
-Diese Vorgabe steht in Spannung zur internen Regel «keine Verweise und Links in Dokumenten». Hier
-gilt der Arbeitsauftrag, weil die Verlinkung Teil der Bewertung ist.
-
-Die Dokumente tragen ein Datumspräfix (`JJJJMMTT_NNN_Bezeichnung.md`). Der Arbeitsauftrag nennt sie
-ohne Präfix (`README.md`, `systembeschreibung.md`, `berichte/vorfall-01.md`,
-`entscheidungen/ADR-001.md`). Zuordnung und Inhalt sind unverändert; `README.md` bleibt als Einstieg
-ohne Präfix.
-
-<a id="12-quellen"></a>
-## 12 Quellen
+<a id="11-quellen"></a>
+## 11 Quellen
 
 - «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026.
 - «Vorgangsnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026.
