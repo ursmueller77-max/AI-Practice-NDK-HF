@@ -19,7 +19,7 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
-| 1.14 | 2026-12-10 | Deckblatt liegt neu in PDF/; Links in der Uebersicht angepasst. |
+| 1.14 | 2026-12-10 | Deckblatt im Stamm: Abschnitte Tools und Schwierigkeiten ergänzt, Links angepasst. |
 | 1.13 | 2026-12-10 | Abschnitt Namensschema und Ablage mit Begründung ergänzt. |
 | 1.12 | 2026-12-10 | Quellenangaben mit Seitenzahlen ergänzt. |
 
@@ -86,8 +86,8 @@ Datum, die Adresse des Repositorys und die enthaltenen Dateien.
 | [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) | Regenvorfall: Beobachtungen, Protokollauszug des Controllers C1, Schlussfolgerungen, offene Fragen | erstellt |
 | [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) | Architekturentscheid zur Wetterregel: Kontext, Möglichkeiten, Entscheid, Begründung, Folgen und Grenzen | erstellt |
 | [20261204_005_Aufgabe_Selbstkontrolle.md](20261204_005_Aufgabe_Selbstkontrolle.md) | Prüfpunkte aller vier Aufgaben und der Abgabe als eine Liste | erstellt |
-| [Abgabe_Deckblatt.pdf](PDF/Abgabe_Deckblatt.pdf) | Deckblatt für die Abgabe, eine Seite: Name, Kurs, Datum, Repository-Adresse, Inhalt der Dokumentation | erstellt |
-| [Abgabe_Deckblatt.docx](PDF/Abgabe_Deckblatt.docx) | Editierbare Vorlage des Deckblatts, gleicher Inhalt | erstellt |
+| [Abgabe_Deckblatt.pdf](Abgabe_Deckblatt.pdf) | Deckblatt für die Abgabe, eine Seite: Name, Kurs, Datum, Repository-Adresse, Inhalt der Dokumentation, eingesetzte Tools, Schwierigkeiten | erstellt |
+| [Abgabe_Deckblatt.docx](Abgabe_Deckblatt.docx) | Editierbare Vorlage des Deckblatts, gleicher Inhalt | erstellt |
 
 <a id="7-namensschema-und-ablage"></a>
 ## 7 Namensschema und Ablage
