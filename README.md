@@ -19,9 +19,9 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.7 | 2026-12-10 | Deckblatt für die Abgabe (PDF und DOCX) aufgenommen und beschrieben. |
 | 1.6 | 2026-12-10 | Offenen Punkt präzisiert: Regenmenge nicht gemessen, Wassermenge nicht messbar, Schaden nicht untersucht. |
 | 1.5 | 2026-12-10 | Offenen Punkt zur nicht gemessenen Wirkung der Wetterregel entfernt; der Entscheid A steht im ADR-001. |
-| 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt; Kapitel Hinweis zur Form entfernt. |
 
 <a id="2-status"></a>
 ## 2 Status
@@ -73,12 +73,17 @@ Anlagenzustand und die getroffenen Entscheide nachvollziehen müssen.
 <a id="6-dokumentierter-stand"></a>
 ## 6 Dokumentierter Stand
 
+Neben den Markdown-Dokumenten liegt ein Deckblatt für die Abgabe bereit. Es nennt Name, Kurs,
+Datum, die Adresse des Repositorys und die enthaltenen Dateien.
+
 | Datei | Inhalt | Stand |
 |---|---|---|
 | [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md) | Aufbau des Systems, Bestandteile, Wasserweg, Steuerung, Automatik und Handbetrieb, Wetteranbindung, Protokolle, Daten und Grenzen | erstellt |
 | [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) | Regenvorfall: Beobachtungen, Protokollauszug des Controllers C1, Schlussfolgerungen, offene Fragen | erstellt |
 | [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) | Architekturentscheid zur Wetterregel: Kontext, Möglichkeiten, Entscheid, Begründung, Folgen und Grenzen | erstellt |
 | [20261204_005_Aufgabe_Selbstkontrolle.md](20261204_005_Aufgabe_Selbstkontrolle.md) | Prüfpunkte aller vier Aufgaben und der Abgabe als eine Liste | erstellt |
+| [Abgabe_Deckblatt.pdf](Abgabe_Deckblatt.pdf) | Deckblatt für die Abgabe, eine Seite: Name, Kurs, Datum, Repository-Adresse, Inhalt der Dokumentation | erstellt |
+| [Abgabe_Deckblatt.docx](Abgabe_Deckblatt.docx) | Editierbare Vorlage des Deckblatts, gleicher Inhalt | erstellt |
 
 <a id="7-leseweg"></a>
 ## 7 Leseweg
