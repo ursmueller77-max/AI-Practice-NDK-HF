@@ -18,9 +18,9 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.10 | 2026-12-10 | Zitierfehler korrigiert: Unterlage heisst Vorfallnotiz 01. |
 | 1.9 | 2026-12-10 | Status aktualisiert: Abgabe erfolgt, offen sind nur die Kästchen der Aufgaben 1 bis 4. |
 | 1.8 | 2026-12-10 | Kapitel Offene Punkte entfernt; die zwei To-dos stehen im Status und in der Prüfliste. |
-| 1.7 | 2026-12-10 | Deckblatt für die Abgabe (PDF und DOCX) aufgenommen und beschrieben. |
 
 <a id="2-status"></a>
 ## 2 Status
@@ -167,6 +167,6 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
 ## 10 Quellen
 
 - «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026.
-- «Vorgangsnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026.
+- «Vorfallnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026.
 - «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026.
 - Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.

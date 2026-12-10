@@ -18,9 +18,9 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.5 | 2026-12-10 | Zitierfehler korrigiert: Unterlage heisst Vorfallnotiz 01. |
 | 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
 | 1.3 | 2026-12-10 | Entscheid ausformuliert: zwei Möglichkeiten, gewählte Regel, Begründung, Folgen und Grenzen. |
-| 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 
 <a id="2-status"></a>
 ## 2 Status
@@ -156,6 +156,6 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 4.
 - «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026, Leitung des
   Aussenbereichs 1.
 - «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026.
-- «Vorgangsnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026, mit Protokollauszug des
+- «Vorfallnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026, mit Protokollauszug des
   Controllers (C1).
 - Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
