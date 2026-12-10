@@ -17,9 +17,10 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.7 | 2026-12-10 | Quellenangaben mit Seitenzahlen ergänzt. |
 | 1.6 | 2026-12-10 | Zitierfehler korrigiert: Unterlage heisst Vorfallnotiz 01. |
 | 1.5 | 2026-12-10 | Schlussfolgerung 3 präzisiert: Regenmenge nicht gemessen, Wassermenge nicht messbar, Topffeuchte nicht gemessen. |
-| 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
+
 
 <a id="2-status"></a>
 ## 2 Status
@@ -119,6 +120,6 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 3.
 <a id="9-quellen"></a>
 ## 9 Quellen
 
-- «Vorfallnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026, Aussenbereich 1, mit
+- «Vorfallnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026, Aussenbereich 1, Seite 1, mit
   Protokollauszug des Controllers (C1).
-- Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
+- Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026, Seite 4.

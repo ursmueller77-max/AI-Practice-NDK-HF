@@ -21,9 +21,10 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.7 | 2026-12-10 | Quellenangaben mit Seitenzahlen ergänzt. |
 | 1.6 | 2026-12-10 | Vermerk bei fehlenden Wetterangaben der verantwortlichen Person zugeordnet. |
 | 1.5 | 2026-12-10 | Verschiebung nur beim Abendlauf zugelassen; Morgenlauf bleibt auf 06:00 Uhr. |
-| 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
+
 
 
 
@@ -181,6 +182,6 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 1.
 ## 13 Quellen
 
 - «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», Dokumentstand 12. Oktober
-  2026.
-- «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026.
-- Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
+  2026, Seiten 1–2.
+- «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026, Seite 1.
+- Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026, Seiten 1–2.

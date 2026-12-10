@@ -18,9 +18,10 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.12 | 2026-12-10 | Quellenangaben mit Seitenzahlen ergänzt. |
 | 1.11 | 2026-12-10 | Verschiebung nur beim Abendlauf zugelassen; Morgenlauf bleibt auf 06:00 Uhr. |
 | 1.10 | 2026-12-10 | Zitierfehler korrigiert: Unterlage heisst Vorfallnotiz 01. |
-| 1.9 | 2026-12-10 | Status aktualisiert: Abgabe erfolgt, offen sind nur die Kästchen der Aufgaben 1 bis 4. |
+
 
 
 <a id="2-status"></a>
@@ -168,7 +169,7 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
 <a id="10-quellen"></a>
 ## 10 Quellen
 
-- «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026.
-- «Vorfallnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026.
-- «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026.
-- Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
+- «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026, Seiten 1–2.
+- «Vorfallnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026, Seite 1.
+- «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026, Seite 1.
+- Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026, Seiten 1–7.
