@@ -18,9 +18,10 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.11 | 2026-12-10 | Verschiebung nur beim Abendlauf zugelassen; Morgenlauf bleibt auf 06:00 Uhr. |
 | 1.10 | 2026-12-10 | Zitierfehler korrigiert: Unterlage heisst Vorfallnotiz 01. |
 | 1.9 | 2026-12-10 | Status aktualisiert: Abgabe erfolgt, offen sind nur die Kästchen der Aufgaben 1 bis 4. |
-| 1.8 | 2026-12-10 | Kapitel Offene Punkte entfernt; die zwei To-dos stehen im Status und in der Prüfliste. |
+
 
 <a id="2-status"></a>
 ## 2 Status
@@ -62,8 +63,9 @@ Anlagenzustand und die getroffenen Entscheide nachvollziehen müssen.
 - **Automatik und Handbetrieb:** täglich 06:00 und 18:00 Uhr, je zehn Minuten; die Handtaste erlaubt
   manuelle Läufe und verändert die geplanten Termine nicht.
 - **Wetteranbindung:** M1 liefert Regenbeobachtung der vergangenen und Schauerprognose für die
-  kommende Stunde. Bei beobachtetem Regen fällt der Lauf aus, bei blosser Prognose wird er einmal um
-  eine Stunde verschoben, bei fehlenden Angaben findet er statt.
+  kommende Stunde. Bei beobachtetem Regen fällt der Lauf aus; bei blosser Prognose wird der Abendlauf
+  einmal um eine Stunde auf 19:00 Uhr verschoben, der Morgenlauf findet statt; bei fehlenden Angaben
+  findet der Lauf statt.
 - **Protokolle und Beobachtungen:** Das Geräteprotokoll hält Datum, Uhrzeit und Betriebsart jedes
   Befehls fest, keine Wassermenge. Beobachtungen stehen handschriftlich im Betriebsjournal.
 - **Daten und Grenzen:** Keine Bodenfeuchte- und Temperaturmessung, keine Rückmeldung aus (D1). Ob

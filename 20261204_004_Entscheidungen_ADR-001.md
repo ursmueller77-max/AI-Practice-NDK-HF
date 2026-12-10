@@ -18,9 +18,10 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.6 | 2026-12-10 | Verschiebung nur beim Abendlauf zugelassen; Morgenlauf bleibt auf 06:00 Uhr. |
 | 1.5 | 2026-12-10 | Zitierfehler korrigiert: Unterlage heisst Vorfallnotiz 01. |
 | 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
-| 1.3 | 2026-12-10 | Entscheid ausformuliert: zwei Möglichkeiten, gewählte Regel, Begründung, Folgen und Grenzen. |
+
 
 <a id="2-status"></a>
 ## 2 Status
@@ -76,10 +77,10 @@ Verhalten des Controllers (C1) in den einzelnen Fällen:
 | Fall | Möglichkeit A | Möglichkeit B |
 |---|---|---|
 | Regen in der vergangenen Stunde beobachtet | Lauf fällt aus, kein Nachholen | Lauf fällt aus, kein Nachholen |
-| Nur Schauer prognostiziert | Lauf einmal um eine Stunde verschoben | Lauf fällt aus |
+| Nur Schauer prognostiziert | Abendlauf einmal um eine Stunde verschoben, Morgenlauf findet statt | Lauf fällt aus |
 | Wetterangabe fehlt | Lauf findet statt, Vermerk im Betriebsjournal | Lauf findet statt, Vermerk im Betriebsjournal |
 | Wetterangabe ungültig | Lauf findet statt, Vermerk im Betriebsjournal | Lauf findet statt, Vermerk im Betriebsjournal |
-| Verschiebung | einmal, um eine Stunde | keine |
+| Verschiebung | einmal, um eine Stunde, nur Abendlauf | keine |
 
 <a id="6-entscheid"></a>
 ## 6 Entscheid
@@ -89,7 +90,9 @@ Gewählt wird **Möglichkeit A**. Ab dem 21. Oktober 2026 gilt für den Aussenbe
 1. Wurde in der vergangenen Stunde Regen beobachtet, fällt der geplante Lauf aus. Er wird nicht
    nachgeholt.
 2. Wurde kein Regen beobachtet, ist aber für die kommende Stunde ein Schauer vorhergesagt, wird der
-   geplante Lauf einmal um eine Stunde verschoben und dann ausgeführt.
+   Lauf um 18:00 Uhr einmal um eine Stunde auf 19:00 Uhr verschoben und dann ausgeführt. Der Lauf um
+   06:00 Uhr findet zum geplanten Termin statt; er wird nicht verschoben, weil 07:00 Uhr im Fenster
+   zwischen 06:00 und 18:00 Uhr läge.
 3. Fehlt eine Wetterangabe oder ist sie ungültig, findet der Lauf zum geplanten Termin statt. Der
    Ausfall der Angabe wird im Betriebsjournal vermerkt.
 
@@ -109,8 +112,11 @@ Die beiden festen Termine (06:00 und 18:00 Uhr), der Wasserweg und die Handtaste
 - **Der Vorfall vom 20. Oktober stützt Regel 1.** Zwanzig Minuten vor dem Termin hatte es geregnet,
   die Töpfe waren noch nass. Ein Ausfall in diesem Fall verhindert genau die Situation, die den
   Vorfall ausgelöst hat.
-- **Die Prognose wird genutzt, ohne die Pflanzen zu gefährden.** Ein verschobener Lauf findet noch
-  am selben Tag statt. Trifft der Schauer nicht ein, ist die Bewässerung nur um eine Stunde später.
+- **Die Prognose wird nur beim Abendlauf genutzt.** Eine Verschiebung auf 19:00 Uhr liegt ausserhalb
+  des Fensters zwischen 06:00 und 18:00 Uhr. Eine Verschiebung des Morgenlaufs auf 07:00 Uhr würde
+  einen zusätzlichen automatischen Lauf in diesem Fenster erzeugen und damit die Vorgabe verletzen.
+  Ein verschobener Abendlauf findet noch am selben Tag statt; trifft der Schauer nicht ein, ist die
+  Bewässerung nur eine Stunde später.
 - **Fehlende Angaben führen zum Lauf.** Bei unklarer Datenlage ist zu wenig Wasser schädlicher als
   ein Lauf zu viel; der Ausfall wird deshalb nur bei belegtem Regen angeordnet. Zusätzlich entsteht
   durch den Vermerk im Betriebsjournal eine Spur für die Leitung.
@@ -125,7 +131,7 @@ Folgen für den Betrieb:
 
 - Bei Ausfall oder Verschiebung entsteht kein zusätzlicher Aufwand; der Controller entscheidet.
 - Bei fehlenden oder ungültigen Angaben entsteht Protokollaufwand im Betriebsjournal.
-- Ein verschobener Lauf findet um 07:00 Uhr beziehungsweise 19:00 Uhr statt.
+- Ein verschobener Lauf findet nur beim Abendlauf statt, um 19:00 Uhr.
 - Die Systembeschreibung enthält den neuen Wetterstand; dort ist der bisherige starre Betrieb
   weiterhin beschrieben.
 

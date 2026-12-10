@@ -21,9 +21,10 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.5 | 2026-12-10 | Verschiebung nur beim Abendlauf zugelassen; Morgenlauf bleibt auf 06:00 Uhr. |
 | 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
 | 1.3 | 2026-12-10 | Inhalt aus den Unterlagen ergänzt: Zweck, Bestandteile, Wasserweg, Automatik, Wetteranbindung, Protokolle, Daten und Grenzen. |
-| 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
+
 
 <a id="2-status"></a>
 ## 2 Status
@@ -123,8 +124,9 @@ Der Controller (C1) berücksichtigt diese Angaben bei den geplanten Läufen nach
 
 - **Regen in der vergangenen Stunde beobachtet:** Der geplante Lauf fällt aus. Er wird nicht
   nachgeholt.
-- **Kein Regen beobachtet, Schauer für die kommende Stunde vorhergesagt:** Der geplante Lauf wird
-  einmal um eine Stunde verschoben und dann ausgeführt.
+- **Kein Regen beobachtet, Schauer für die kommende Stunde vorhergesagt:** Der Lauf um 18:00 Uhr wird
+  einmal um eine Stunde auf 19:00 Uhr verschoben und dann ausgeführt. Der Lauf um 06:00 Uhr findet
+  zum geplanten Termin statt.
 - **Angabe fehlt oder ist ungültig:** Der Lauf findet zum geplanten Termin statt. Der Vorfall wird im
   Betriebsjournal vermerkt.
 
