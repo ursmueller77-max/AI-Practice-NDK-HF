@@ -93,13 +93,13 @@ sichtbar ist, welche Punkte belegt erfüllt sind.
 <a id="9-abgabe-und-repository"></a>
 ## 9 Abgabe und Repository
 
-- [ ] Repository auf GitHub oder GitLab angelegt, leer, ohne automatisch erzeugte README,
+- [X] Repository auf GitHub oder GitLab angelegt, leer, ohne automatisch erzeugte README,
       `.gitignore` oder Lizenz.
-- [ ] Die vier Ergebnisdateien liegen im Repository, `README.md` direkt im Stamm.
-- [ ] Ein gemeinsamer Commit für alle vier Aufgaben.
-- [ ] Der Commit ist gepusht, `git log -1 --oneline` zeigt ihn.
-- [ ] Das Repository ist öffentlich zugänglich.
-- [ ] Die URL der Startseite steht in der Abgabe; kein Link auf das Profil.
+- [X] Die vier Ergebnisdateien liegen im Repository, `README.md` direkt im Stamm.
+- [X] Ein gemeinsamer Commit für alle vier Aufgaben.
+- [X] Der Commit ist gepusht, `git log -1 --oneline` zeigt ihn.
+- [X] Das Repository ist öffentlich zugänglich.
+- [X] Die URL der Startseite steht in der Abgabe; kein Link auf das Profil.
 
 <a id="10-offene-punkte"></a>
 ## 10 Offene Punkte
