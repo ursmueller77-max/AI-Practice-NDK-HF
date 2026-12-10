@@ -11,17 +11,16 @@
 - [7 Aufgabe 3 — Bericht](#7-aufgabe-3--bericht)
 - [8 Aufgabe 4 — Architekturentscheid](#8-aufgabe-4--architekturentscheid)
 - [9 Abgabe und Repository](#9-abgabe-und-repository)
-- [10 Offene Punkte](#10-offene-punkte)
-- [11 Quellen](#11-quellen)
+- [10 Quellen](#10-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.5 | 2026-12-10 | Kapitel Offene Punkte entfernt, nachdem die Abgabepunkte erledigt sind. |
 | 1.4 | 2026-12-10 | Stand auf erstellte Dokumente angepasst; offene Punkte aktualisiert. |
 | 1.3 | 2026-12-04 | Titel angepasst; Kapitel Selbstkontrolle der übrigen Dokumente hierher übernommen. |
-| 1.2 | 2026-12-04 | Datei nach Namensschema auf 005 umbenannt. |
 
 <a id="2-status"></a>
 ## 2 Status
@@ -101,13 +100,7 @@ sichtbar ist, welche Punkte belegt erfüllt sind.
 - [X] Das Repository ist öffentlich zugänglich.
 - [X] Die URL der Startseite steht in der Abgabe; kein Link auf das Profil.
 
-<a id="10-offene-punkte"></a>
-## 10 Offene Punkte
-
-- Die Kästchen sind von Hand zu prüfen; die Dokumente enthalten keine Platzhalter mehr.
-- In der Abgabe ist die URL der Repository-Startseite einzutragen.
-
-<a id="11-quellen"></a>
-## 11 Quellen
+<a id="10-quellen"></a>
+## 10 Quellen
 
 - Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026, Seiten 1–7.

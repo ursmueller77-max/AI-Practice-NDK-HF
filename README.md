@@ -18,9 +18,9 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.9 | 2026-12-10 | Status aktualisiert: Abgabe erfolgt, offen sind nur die Kästchen der Aufgaben 1 bis 4. |
 | 1.8 | 2026-12-10 | Kapitel Offene Punkte entfernt; die zwei To-dos stehen im Status und in der Prüfliste. |
 | 1.7 | 2026-12-10 | Deckblatt für die Abgabe (PDF und DOCX) aufgenommen und beschrieben. |
-| 1.6 | 2026-12-10 | Offenen Punkt präzisiert: Regenmenge nicht gemessen, Wassermenge nicht messbar, Schaden nicht untersucht. |
 
 <a id="2-status"></a>
 ## 2 Status
@@ -30,7 +30,7 @@
 > **Bearbeitungsstand:** Alle Dokumente sind inhaltlich aus den Unterlagen erstellt. Das Repository
 > ist öffentlich erreichbar und enthält alle Commits.
 >
-> **Noch zu tun:** Kästchen der Selbstkontrolle prüfen, Abgabe-URL eintragen.
+> **Noch zu tun:** Kästchen der Aufgaben 1 bis 4 in der Prüfliste prüfen. Die Abgabe ist erfolgt.
 
 <a id="3-ziel"></a>
 ## 3 Ziel
