@@ -10,14 +10,15 @@
 - [6 Entscheid](#6-entscheid)
 - [7 Begründung](#7-begründung)
 - [8 Folgen und Grenzen](#8-folgen-und-grenzen)
-- [9 Quellen](#9-quellen)
+- [9 Verweise](#9-verweise)
+- [10 Quellen](#10-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
-| 1.4 | 2026-12-10 | Kapitel Verweise entfernt; alle Links ausser Inhaltsverzeichnis entfernt. |
+| 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
 | 1.3 | 2026-12-10 | Entscheid ausformuliert: zwei Möglichkeiten, gewählte Regel, Begründung, Folgen und Grenzen. |
 | 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 
@@ -27,7 +28,8 @@
 > **Stand:** 10. Dezember 2026
 >
 > **Grundlage:** «Vorgaben für die Wetterregel — Entscheidungsrahmen 01» vom 21. Oktober 2026, die
-> Ausgangslage vom 12. Oktober 2026 und der Vorfallbericht vom 20. Oktober 2026.
+> Ausgangslage vom 12. Oktober 2026 und der Vorfallbericht
+> [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) vom 20. Oktober 2026.
 >
 > **Status des Entscheids:** angenommen. Die Leitung des Aussenbereichs (A1) übernimmt die Regel ab
 > dem 21. Oktober 2026.
@@ -138,8 +140,18 @@ Grenzen dieser Entscheidung:
 - Nicht Gegenstand dieses Entscheids: zusätzliche automatische Läufe zwischen 06:00 und 18:00 Uhr,
   eine Bewässerung nach Bedarf einzelner Pflanzen und Änderungen am Wasserweg.
 
-<a id="9-quellen"></a>
-## 9 Quellen
+<a id="9-verweise"></a>
+## 9 Verweise
+
+- Systembeschreibung, Abschnitt Wetteranbindung und Zeitprogramm:
+  [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md)
+- Vorfallbericht: [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md)
+- Einstieg: [README.md](README.md)
+
+Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 4.
+
+<a id="10-quellen"></a>
+## 10 Quellen
 
 - «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026, Leitung des
   Aussenbereichs 1.

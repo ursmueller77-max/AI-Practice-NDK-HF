@@ -9,14 +9,15 @@
 - [5 Protokollauszug des Controllers C1](#5-protokollauszug-des-controllers-c1)
 - [6 Schlussfolgerungen mit Begründung](#6-schlussfolgerungen-mit-begründung)
 - [7 Offene Fragen und nicht belegte Vermutungen](#7-offene-fragen-und-nicht-belegte-vermutungen)
-- [8 Quellen](#8-quellen)
+- [8 Verweise](#8-verweise)
+- [9 Quellen](#9-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
-| 1.4 | 2026-12-10 | Kapitel Verweise entfernt; alle Links ausser Inhaltsverzeichnis entfernt. |
+| 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
 | 1.3 | 2026-12-10 | Inhalt aus der Vorfallnotiz und dem Protokollauszug ergänzt; Beobachtungen, Befehle, Schlussfolgerungen und offene Fragen getrennt. |
 | 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 
@@ -105,8 +106,17 @@ ein Schaden untersucht. Die Sorge der Mitarbeiterin ist eine Vermutung.
 Nicht belegte Vermutung, ausdrücklich als solche: Der Lauf hat Wasser verschwendet und den Töpfen
 geschadet. Belegt sind nur der Befehl und der beobachtete Wasseraustritt.
 
-<a id="8-quellen"></a>
-## 8 Quellen
+<a id="8-verweise"></a>
+## 8 Verweise
+
+- Systembeschreibung, Abschnitt Protokolle und Beobachtungen:
+  [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md)
+- Einstieg: [README.md](README.md)
+
+Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 3.
+
+<a id="9-quellen"></a>
+## 9 Quellen
 
 - «Vorgangsnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026, Aussenbereich 1, mit
   Protokollauszug des Controllers (C1).
