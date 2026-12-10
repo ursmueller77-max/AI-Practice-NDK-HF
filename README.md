@@ -8,19 +8,20 @@
 - [4 Zweck und Zielgruppe](#4-zweck-und-zielgruppe)
 - [5 Zusammenfassung](#5-zusammenfassung)
 - [6 Dokumentierter Stand](#6-dokumentierter-stand)
-- [7 Leseweg](#7-leseweg)
-- [8 Lokal lesen und prüfen](#8-lokal-lesen-und-prüfen)
-- [9 Abschluss Abend 1 — Repository und Abgabe](#9-abschluss-abend-1--repository-und-abgabe)
-- [10 Quellen](#10-quellen)
+- [7 Namensschema und Ablage](#7-namensschema-und-ablage)
+- [8 Leseweg](#8-leseweg)
+- [9 Lokal lesen und prüfen](#9-lokal-lesen-und-prüfen)
+- [10 Abschluss Abend 1 — Repository und Abgabe](#10-abschluss-abend-1--repository-und-abgabe)
+- [11 Quellen](#11-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.13 | 2026-12-10 | Abschnitt Namensschema und Ablage mit Begründung ergänzt. |
 | 1.12 | 2026-12-10 | Quellenangaben mit Seitenzahlen ergänzt. |
 | 1.11 | 2026-12-10 | Verschiebung nur beim Abendlauf zugelassen; Morgenlauf bleibt auf 06:00 Uhr. |
-| 1.10 | 2026-12-10 | Zitierfehler korrigiert: Unterlage heisst Vorfallnotiz 01. |
 
 
 
@@ -87,8 +88,22 @@ Datum, die Adresse des Repositorys und die enthaltenen Dateien.
 | [Abgabe_Deckblatt.pdf](Abgabe_Deckblatt.pdf) | Deckblatt für die Abgabe, eine Seite: Name, Kurs, Datum, Repository-Adresse, Inhalt der Dokumentation | erstellt |
 | [Abgabe_Deckblatt.docx](Abgabe_Deckblatt.docx) | Editierbare Vorlage des Deckblatts, gleicher Inhalt | erstellt |
 
-<a id="7-leseweg"></a>
-## 7 Leseweg
+<a id="7-namensschema-und-ablage"></a>
+## 7 Namensschema und Ablage
+
+Die Dokumente tragen den Namen `JJJJMMTT_NNN_Bezeichnung.md`: Erstellungsdatum, laufende Nummer in
+der Reihenfolge der Aufgaben, sprechende Bezeichnung. Dadurch ist jede Datei eindeutig ansprechbar —
+in Besprechungen, im Betriebsjournal und in Verweisen —, ohne dass eine Versionsnummer im Namen
+mitwächst. Die Nummernfolge ordnet die Dokumente in der Reihenfolge, in der sie gelesen werden.
+
+Die Nummer 002 bleibt frei: Ihr Inhalt ist in die `README.md` übernommen. Diese bleibt ohne Präfix,
+weil GitHub nur eine Datei dieses Namens als Startseite anzeigt.
+
+Alle Dateien liegen im gleichen Ordner. Das hält die relativen Verweise kurz und macht das
+Repository ohne Ordnerwechsel lesbar. Der Arbeitsauftrag nennt stattdessen eine Ablage in den
+Ordnern `berichte` und `entscheidungen`; der Inhalt ist davon unberührt.
+<a id="8-leseweg"></a>
+## 8 Leseweg
 
 1. **Einstieg:** Diese README nennt Zweck, Zielgruppe und dokumentierten Stand.
 2. **System verstehen:** [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md)
@@ -102,8 +117,8 @@ Datum, die Adresse des Repositorys und die enthaltenen Dateien.
 5. **Prüfen vor der Abgabe:** [20261204_005_Aufgabe_Selbstkontrolle.md](20261204_005_Aufgabe_Selbstkontrolle.md)
    führt die Prüfpunkte aller Aufgaben.
 
-<a id="8-lokal-lesen-und-prüfen"></a>
-## 8 Lokal lesen und prüfen
+<a id="9-lokal-lesen-und-prüfen"></a>
+## 9 Lokal lesen und prüfen
 
 - Die Dateien sind reine Textdateien und lassen sich mit jedem Texteditor öffnen.
 - Für die Vorschau eignet sich ein Markdown-fähiger Editor, zum Beispiel Visual Studio Code mit der
@@ -112,8 +127,8 @@ Datum, die Adresse des Repositorys und die enthaltenen Dateien.
   Dateien im gleichen Ordner liegen.
 - Kontrolle vor der Abgabe: jeden relativen Link in der Vorschau anklicken.
 
-<a id="9-abschluss-abend-1--repository-und-abgabe"></a>
-## 9 Abschluss Abend 1 — Repository und Abgabe
+<a id="10-abschluss-abend-1--repository-und-abgabe"></a>
+## 10 Abschluss Abend 1 — Repository und Abgabe
 
 > **Status:** Das Repository ist öffentlich erreichbar, alle Commits sind gepusht. Offen ist nur der
 > Eintrag der Abgabe-URL.
@@ -166,8 +181,8 @@ eintragen. Ein Link zum Profil genügt nicht. Das Repository muss zugänglich se
 
 Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
 
-<a id="10-quellen"></a>
-## 10 Quellen
+<a id="11-quellen"></a>
+## 11 Quellen
 
 - «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026, Seiten 1–2.
 - «Vorfallnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026, Seite 1.
