@@ -17,9 +17,9 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.5 | 2026-12-10 | Schlussfolgerung 3 präzisiert: Regenmenge nicht gemessen, Wassermenge nicht messbar, Topffeuchte nicht gemessen. |
 | 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
 | 1.3 | 2026-12-10 | Inhalt aus der Vorfallnotiz und dem Protokollauszug ergänzt; Beobachtungen, Befehle, Schlussfolgerungen und offene Fragen getrennt. |
-| 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
 
 <a id="2-status"></a>
 ## 2 Status
@@ -82,8 +82,9 @@ Wasser austrat, ist unbekannt.
 
 **3. Der Lauf war nach dem Regen vermutlich unnötig.** Belege: Regen von etwa 17:25 bis 17:45 Uhr,
 Wasser auf mehreren Topfoberflächen um 17:55 Uhr und am Folgemorgen noch auffällig nasse Töpfe. Das
-ist eine mögliche Folge, keine nachgewiesene: es fehlen Regenmenge, Wassermenge und eine Messung der
-Topffeuchte.
+ist eine mögliche Folge, keine nachgewiesene. Es fehlen drei verschiedene Grössen: die Regenmenge
+wurde nicht gemessen, die Wassermenge misst das Geräteprotokoll nicht, und die Topffeuchte wurde
+nicht gemessen.
 
 **4. Die Wetterinformation der Mitarbeiterin konnte den Lauf nicht beeinflussen.** Grund: die
 Anzeige auf dem privaten Wetterbildschirm war nicht mit dem Controller (C1) verbunden. Die

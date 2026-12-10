@@ -19,9 +19,9 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.6 | 2026-12-10 | Offenen Punkt präzisiert: Regenmenge nicht gemessen, Wassermenge nicht messbar, Schaden nicht untersucht. |
 | 1.5 | 2026-12-10 | Offenen Punkt zur nicht gemessenen Wirkung der Wetterregel entfernt; der Entscheid A steht im ADR-001. |
 | 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt; Kapitel Hinweis zur Form entfernt. |
-| 1.3 | 2026-12-10 | Zusammenfassung aus der Systembeschreibung ergänzt; dokumentierter Stand nachgeführt; offene Punkte aktualisiert. |
 
 <a id="2-status"></a>
 ## 2 Status
@@ -162,8 +162,8 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
 <a id="10-offene-punkte"></a>
 ## 10 Offene Punkte
 
-- Die Vorfallnotiz nennt weder Regenmenge noch Wassermenge; ein Pflanzenschaden wurde nicht
-  untersucht.
+- Die Vorfallnotiz nennt keine Regenmenge; das Geräteprotokoll misst keine Wassermenge; ein Schaden
+  an Pflanzen wurde nicht untersucht.
 - Die Kästchen in `20261204_005_Aufgabe_Selbstkontrolle.md` sind zu prüfen und abzuhaken.
 - Die URL der Repository-Startseite ist in das Abgabedokument einzutragen.
 
