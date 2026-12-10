@@ -19,17 +19,17 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.4 | 2026-12-10 | Stand auf erstellte Dokumente angepasst; offene Punkte aktualisiert. |
 | 1.3 | 2026-12-04 | Titel angepasst; Kapitel Selbstkontrolle der übrigen Dokumente hierher übernommen. |
 | 1.2 | 2026-12-04 | Datei nach Namensschema auf 005 umbenannt. |
-| 1.1 | 2026-12-04 | Inhaltsverzeichnis und Nummerierung nach Dokument-Standard erzeugt. |
 
 <a id="2-status"></a>
 ## 2 Status
 
-> **Stand:** 04. Dezember 2026
+> **Stand:** 10. Dezember 2026
 >
-> **Bearbeitungsstand:** Alle 21 Prüfpunkte der vier Aufgaben sind aufgenommen. Die Kästchen sind
-> offen, solange die Dokumente Platzhalter enthalten.
+> **Bearbeitungsstand:** Alle 21 Prüfpunkte der vier Aufgaben und die sechs Abgabepunkte sind
+> aufgenommen. Die Dokumente sind inhaltlich erstellt; die Kästchen sind zu prüfen und abzuhaken.
 
 <a id="3-ziel"></a>
 ## 3 Ziel
@@ -104,9 +104,8 @@ sichtbar ist, welche Punkte belegt erfüllt sind.
 <a id="10-offene-punkte"></a>
 ## 10 Offene Punkte
 
-- Die inhaltlichen Prüfpunkte der Aufgaben 1 bis 4 lassen sich erst abhaken, wenn die drei
-  Unterlagen vorliegen: Ausgangslage, Regenvorfall, Vorgaben für die Wetterregel.
-- Punkt 5 der Abgabe ist offen: das Repository ist derzeit nicht öffentlich erreichbar.
+- Die Kästchen sind von Hand zu prüfen; die Dokumente enthalten keine Platzhalter mehr.
+- In der Abgabe ist die URL der Repository-Startseite einzutragen.
 
 <a id="11-quellen"></a>
 ## 11 Quellen

@@ -18,21 +18,20 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.3 | 2026-12-10 | Entscheid ausformuliert: zwei Möglichkeiten, gewählte Regel, Begründung, Folgen und Grenzen. |
 | 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
-| 1.1 | 2026-12-04 | Kapitel Änderungsprotokoll, Ziel und Quellen ergänzt; Inhaltsverzeichnis nachgeführt. |
-| 1.0 | 2026-12-04 | Dokument nach Dokument-Standard angelegt. |
 
 <a id="2-status"></a>
 ## 2 Status
 
-> **Stand:** 04. Dezember 2026 (Gerüst)
+> **Stand:** 10. Dezember 2026
 >
-> **Grundlage:** Unterlage «Vorgaben für die Wetterregel», die Ausgangslage und der
-> Vorfallbericht [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md). Die Vorgaben liegen noch
-> nicht vor.
+> **Grundlage:** «Vorgaben für die Wetterregel — Entscheidungsrahmen 01» vom 21. Oktober 2026, die
+> Ausgangslage vom 12. Oktober 2026 und der Vorfallbericht
+> [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) vom 20. Oktober 2026.
 >
-> **Bearbeitungsstand:** Die geforderten Abschnitte stehen. Möglichkeiten, Entscheid und
-> Begründung sind noch offen.
+> **Status des Entscheids:** angenommen. Die Leitung des Aussenbereichs (A1) übernimmt die Regel ab
+> dem 21. Oktober 2026.
 
 <a id="3-ziel"></a>
 ## 3 Ziel
@@ -42,49 +41,103 @@ Die Wetterregel für die geplanten Läufe als Architekturentscheid festhalten un
 <a id="4-kontext"></a>
 ## 4 Kontext
 
-**Offen:** Welche Wetterangaben stehen zur Verfügung, welche Bestandteile und Abläufe müssen
-erhalten bleiben, und ab welchem Datum gilt die Regel? Beobachteter Regen und Prognose sind dabei
-auseinanderzuhalten.
+Die Bewässerung im Aussenbereich (A1) lief bisher starr zu den Terminen 06:00 Uhr und 18:00 Uhr, je
+zehn Minuten, unabhängig vom Wetter. Der Vorfall vom 20. Oktober 2026 zeigt den Fall: Es regnete von
+etwa 17:25 bis 17:45 Uhr, um 18:00 Uhr lief die Bewässerung trotzdem, und am Folgemorgen waren
+einige geprüfte Töpfe noch auffällig nass.
 
-**Gültig ab:** Offen
+Der Wetterdienst (M1) kann für den Aussenbereich angebunden werden. Er liefert zwei getrennte
+Angaben für die Umgebung von A1: ob in der vergangenen Stunde Regen beobachtet wurde und ob für die
+kommende Stunde ein Schauer vorhergesagt ist. Beide Angaben können fehlen oder ungültig sein. Eine
+Prognose ist keine Beobachtung, und weder Beobachtung noch Prognose messen die Feuchtigkeit der
+einzelnen Töpfe.
+
+Erhalten bleiben müssen die beiden festen Termine, der Wasserweg von Wasseranschluss (W1) über
+Ventil (V1) zur Düsengruppe (D1) und die Handtaste am Steuergerät.
+
+**Gültig ab:** 21. Oktober 2026
 
 <a id="5-möglichkeiten"></a>
 ## 5 Möglichkeiten
 
-Mindestens zwei Möglichkeiten sind zu beschreiben, je mit dem Verhalten des Controllers C1 bei
-geplanten Läufen. Die Fälle sind für jede Möglichkeit auszufüllen:
+Beide Möglichkeiten verwenden die Wetterangaben von M1, unterscheiden sich aber darin, welches
+Gewicht die Prognose hat.
+
+- **Möglichkeit A — Beobachtung entscheidet über den Ausfall, Prognose über eine Verschiebung:**
+  Der Lauf fällt nur aus, wenn in der vergangenen Stunde Regen beobachtet wurde. Eine reine
+  Schauerprognose verschiebt den Lauf einmal um eine Stunde, lässt ihn aber nicht ausfallen.
+- **Möglichkeit B — eine Schauerprognose lässt den Lauf ausfallen:** Beobachteter Regen und
+  vorhergesagter Schauer werden gleich behandelt. Bei Prognose wird der Lauf ausgelassen, es wird
+  nichts verschoben.
+
+Verhalten des Controllers (C1) in den einzelnen Fällen:
 
 | Fall | Möglichkeit A | Möglichkeit B |
 |---|---|---|
-| Regen wird gemessen | Offen | Offen |
-| Nur Prognose liegt vor | Offen | Offen |
-| Wetterangabe fehlt | Offen | Offen |
-| Wetterangabe ungültig | Offen | Offen |
-| Lauf wird verschoben | Offen | Offen |
-
-- **Möglichkeit A — Offen:** Kurzbeschreibung, Vor- und Nachteile.
-- **Möglichkeit B — Offen:** Kurzbeschreibung, Vor- und Nachteile.
+| Regen in der vergangenen Stunde beobachtet | Lauf fällt aus, kein Nachholen | Lauf fällt aus, kein Nachholen |
+| Nur Schauer prognostiziert | Lauf einmal um eine Stunde verschoben | Lauf fällt aus |
+| Wetterangabe fehlt | Lauf findet statt, Vermerk im Betriebsjournal | Lauf findet statt, Vermerk im Betriebsjournal |
+| Wetterangabe ungültig | Lauf findet statt, Vermerk im Betriebsjournal | Lauf findet statt, Vermerk im Betriebsjournal |
+| Verschiebung | einmal, um eine Stunde | keine |
 
 <a id="6-entscheid"></a>
 ## 6 Entscheid
 
-**Offen:** gewählte Möglichkeit und das Verhalten in den Fällen der Tabelle oben. Dazu die
-Bedingungen, unter denen Mitarbeitende eingreifen und was danach für die geplanten Läufe gilt.
+Gewählt wird **Möglichkeit A**. Ab dem 21. Oktober 2026 gilt für den Aussenbereich (A1):
+
+1. Wurde in der vergangenen Stunde Regen beobachtet, fällt der geplante Lauf aus. Er wird nicht
+   nachgeholt.
+2. Wurde kein Regen beobachtet, ist aber für die kommende Stunde ein Schauer vorhergesagt, wird der
+   geplante Lauf einmal um eine Stunde verschoben und dann ausgeführt.
+3. Fehlt eine Wetterangabe oder ist sie ungültig, findet der Lauf zum geplanten Termin statt. Der
+   Ausfall der Angabe wird im Betriebsjournal vermerkt.
+
+**Eingriff durch eine Person:** Eine verantwortliche Person greift ein, wenn zwei geplante Termine
+hintereinander ohne gültige Wetterangabe verstrichen sind oder wenn Töpfe bei einer Begehung trocken
+wirken. Sie startet bei Bedarf einen manuellen Lauf über die Handtaste und hält Anlass und
+Beobachtung im Betriebsjournal fest.
+
+Die beiden festen Termine (06:00 und 18:00 Uhr), der Wasserweg und die Handtaste bleiben unverändert.
 
 <a id="7-begründung"></a>
 ## 7 Begründung
 
-**Offen:** Begründung anhand von Ausgangslage, Regenvorfall und Vorgaben für die Wetterregel. Die
-Grenzen der Wetterangaben sind zu benennen.
+- **Beobachteter Regen ist eine Tatsache, eine Prognose nicht.** Die Vorgabe unterscheidet
+  ausdrücklich zwischen beobachtetem Regen und Vorhersage. Nur die Beobachtung rechtfertigt einen
+  Ausfall.
+- **Der Vorfall vom 20. Oktober stützt Regel 1.** Zwanzig Minuten vor dem Termin hatte es geregnet,
+  die Töpfe waren noch nass. Ein Ausfall in diesem Fall verhindert genau die Situation, die den
+  Vorfall ausgelöst hat.
+- **Die Prognose wird genutzt, ohne die Pflanzen zu gefährden.** Ein verschobener Lauf findet noch
+  am selben Tag statt. Trifft der Schauer nicht ein, ist die Bewässerung nur um eine Stunde später.
+- **Fehlende Angaben führen zum Lauf.** Bei unklarer Datenlage ist zu wenig Wasser schädlicher als
+  ein Lauf zu viel; der Ausfall wird deshalb nur bei belegtem Regen angeordnet. Zusätzlich entsteht
+  durch den Vermerk im Betriebsjournal eine Spur für die Leitung.
+- **Die Regel bleibt im vorgegebenen Rahmen.** Die festen Termine, der Wasserweg und die Handtaste
+  bleiben erhalten; zusätzliche automatische Läufe zwischen 06:00 und 18:00 Uhr werden nicht
+  eingeführt.
 
 <a id="8-folgen-und-grenzen"></a>
 ## 8 Folgen und Grenzen
 
-**Offen:** Folgen für die Systembeschreibung und den Betrieb, sowie was diese Entscheidung
-ausdrücklich nicht umfasst. Zusätzliche automatische Läufe zwischen den beiden festen Terminen
-gehören nicht zu dieser Entscheidung.
+Folgen für den Betrieb:
 
-Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 4.
+- Bei Ausfall oder Verschiebung entsteht kein zusätzlicher Aufwand; der Controller entscheidet.
+- Bei fehlenden oder ungültigen Angaben entsteht Protokollaufwand im Betriebsjournal.
+- Ein verschobener Lauf findet um 07:00 Uhr beziehungsweise 19:00 Uhr statt.
+- Die Systembeschreibung enthält den neuen Wetterstand; dort ist der bisherige starre Betrieb
+  weiterhin beschrieben.
+
+Grenzen dieser Entscheidung:
+
+- Die Wetterangaben gelten für die Umgebung von A1, nicht für die Feuchtigkeit der einzelnen Töpfe.
+- Es gibt keine Bodenfeuchte- und keine Temperatursensoren; trockene Töpfe erkennt das System nicht.
+- Eine Prognose kann falsch sein. Fällt ein Lauf wegen Regen aus, obwohl die Töpfe trocken geblieben
+  wären, wird das nicht erkannt.
+- Es wird keine Wassermenge gemessen. Ob die Regel Wasser spart oder Pflanzen schützt, ist nicht
+  gemessen und bleibt offen.
+- Nicht Gegenstand dieses Entscheids: zusätzliche automatische Läufe zwischen 06:00 und 18:00 Uhr,
+  eine Bewässerung nach Bedarf einzelner Pflanzen und Änderungen am Wasserweg.
 
 <a id="9-verweise"></a>
 ## 9 Verweise
@@ -94,10 +147,14 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 4.
 - Vorfallbericht: [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md)
 - Einstieg: [README.md](README.md)
 
+Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 4.
+
 <a id="10-quellen"></a>
 ## 10 Quellen
 
+- «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026, Leitung des
+  Aussenbereichs 1.
+- «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026.
+- «Vorgangsnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026, mit Protokollauszug des
+  Controllers (C1).
 - Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
-- Unterlage «Vorgaben für die Wetterregel» — **liegt noch nicht vor**.
-- Ausgangslage «Systembeschreibung Gartencenter, Aussenbereich 1» — **liegt noch nicht vor**.
-- Vorfallbericht «Regenvorfall», Datei 20261204_003_Berichte_Vorfall-01.md.

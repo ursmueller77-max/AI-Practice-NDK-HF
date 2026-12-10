@@ -20,29 +20,31 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.3 | 2026-12-10 | Zusammenfassung aus der Systembeschreibung ergänzt; dokumentierter Stand nachgeführt; offene Punkte aktualisiert. |
 | 1.2 | 2026-12-04 | Kapitel Selbstkontrolle ausgelagert; Prüfpunkte stehen nur noch in 20261204_005_Aufgabe_Selbstkontrolle.md. |
-| 1.1 | 2026-12-04 | Kapitel Änderungsprotokoll, Ziel und Quellen ergänzt; Inhaltsverzeichnis nachgeführt. |
-| 1.0 | 2026-12-04 | Dokument nach Dokument-Standard angelegt. |
 
 <a id="2-status"></a>
 ## 2 Status
 
-> **Dokumentierter Stand:** 04. Dezember 2026 (Gerüst)
+> **Dokumentierter Stand:** 10. Dezember 2026
 >
-> **Bearbeitungsstand:** Struktur, Leseweg, Abschlussablauf und Selbstkontrolle stehen. Die
-> Inhalte sind noch nicht aus den Unterlagen übernommen; offene Stellen sind als **Offen**
-> gekennzeichnet. Das Repository ist noch nicht erstellt.
+> **Bearbeitungsstand:** Alle Dokumente sind inhaltlich aus den Unterlagen erstellt. Das Repository
+> ist öffentlich erreichbar und enthält alle Commits.
+>
+> **Noch zu tun:** Kästchen der Selbstkontrolle prüfen, Abgabe-URL eintragen.
 
 <a id="3-ziel"></a>
 ## 3 Ziel
 
-Einen schnellen Einstieg in die Dokumentation geben: Zweck, Zielgruppe, dokumentierter Stand und Leseweg.
+Einen schnellen Einstieg in die Dokumentation geben: Zweck, Zielgruppe, dokumentierter Stand und
+Leseweg.
 
 <a id="4-zweck-und-zielgruppe"></a>
 ## 4 Zweck und Zielgruppe
 
-Diese Dokumentation beschreibt die Bewässerung im Aussenbereich 1 des Gartencenters: den Aufbau
-des Systems, die Aufgaben seiner Bestandteile und deren Zusammenspiel.
+Diese Dokumentation beschreibt die Bewässerung im Aussenbereich 1 des Gartencenters: den Aufbau des
+Systems, die Aufgaben seiner Bestandteile und deren Zusammenspiel, den Regenvorfall vom 20. Oktober
+2026 und die Wetterregel, die daraus entstanden ist.
 
 Zielgruppe: die Lehrperson zur Prüfung der Aufgaben 1 bis 4 sowie Mitarbeitende, die den
 Anlagenzustand und die getroffenen Entscheide nachvollziehen müssen.
@@ -50,43 +52,55 @@ Anlagenzustand und die getroffenen Entscheide nachvollziehen müssen.
 <a id="5-zusammenfassung"></a>
 ## 5 Zusammenfassung
 
-**Offen:** Je eine Zeile pro Themenbereich, aus der Systembeschreibung zu übernehmen.
-
-- Zweck und Abgrenzung: Offen
-- Bestandteile und Beteiligte: Offen
-- Wasserweg und Steuerung: Offen
-- Automatik und Handbetrieb: Offen
-- Protokolle und Beobachtungen: Offen
-- Daten und Grenzen: Offen
+- **Zweck und Abgrenzung:** Rund 180 Topfpflanzen stehen im Freien und werden zweimal täglich
+  bewässert, ohne unnötigen Wasserverbrauch und ohne dass Töpfe über längere Zeit nass bleiben.
+  Beschrieben ist nur der Aussenbereich (A1); andere Verkaufsflächen werden getrennt betreut.
+- **Bestandteile und Beteiligte:** Wasseranschluss (W1), Ventil (V1), Düsengruppe (D1), Controller
+  (C1), seit dem 21. Oktober 2026 der Wetterdienst (M1); beteiligt sind Verkaufsteam,
+  verantwortliche Person am Steuergerät und die Leitung des Aussenbereichs.
+- **Wasserweg und Steuerung:** W1 → V1 → D1, bodennahe Mikrosprühdüsen auf das Substrat; C1 sendet
+  Öffnungs- und Schliessbefehl an V1. Ein Befehl belegt den Befehl, nicht den Wasseraustritt.
+- **Automatik und Handbetrieb:** täglich 06:00 und 18:00 Uhr, je zehn Minuten; die Handtaste erlaubt
+  manuelle Läufe und verändert die geplanten Termine nicht.
+- **Wetteranbindung:** M1 liefert Regenbeobachtung der vergangenen und Schauerprognose für die
+  kommende Stunde. Bei beobachtetem Regen fällt der Lauf aus, bei blosser Prognose wird er einmal um
+  eine Stunde verschoben, bei fehlenden Angaben findet er statt.
+- **Protokolle und Beobachtungen:** Das Geräteprotokoll hält Datum, Uhrzeit und Betriebsart jedes
+  Befehls fest, keine Wassermenge. Beobachtungen stehen handschriftlich im Betriebsjournal.
+- **Daten und Grenzen:** Keine Bodenfeuchte- und Temperaturmessung, keine Rückmeldung aus (D1). Ob
+  die Wetterregel Wasser spart oder Pflanzen schützt, ist nicht gemessen.
 
 <a id="6-dokumentierter-stand"></a>
 ## 6 Dokumentierter Stand
 
 | Datei | Inhalt | Stand |
 |---|---|---|
-| [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md) | Aufbau des Systems, Bestandteile, Wasserweg, Steuerung, Automatik und Handbetrieb, Wetteranbindung, Protokolle, Daten und Grenzen | Gerüst |
-| [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) | Regenvorfall: Beobachtungen, Protokollauszug des Controllers C1, Schlussfolgerungen, offene Fragen | Gerüst |
-| [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) | Architekturentscheid zur Wetterregel: Kontext, Möglichkeiten, Entscheid, Begründung, Folgen und Grenzen | Gerüst |
+| [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md) | Aufbau des Systems, Bestandteile, Wasserweg, Steuerung, Automatik und Handbetrieb, Wetteranbindung, Protokolle, Daten und Grenzen | erstellt |
+| [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) | Regenvorfall: Beobachtungen, Protokollauszug des Controllers C1, Schlussfolgerungen, offene Fragen | erstellt |
+| [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) | Architekturentscheid zur Wetterregel: Kontext, Möglichkeiten, Entscheid, Begründung, Folgen und Grenzen | erstellt |
+| [20261204_005_Aufgabe_Selbstkontrolle.md](20261204_005_Aufgabe_Selbstkontrolle.md) | Prüfpunkte aller vier Aufgaben und der Abgabe als eine Liste | erstellt |
 
 <a id="7-leseweg"></a>
 ## 7 Leseweg
 
 1. **Einstieg:** Diese README nennt Zweck, Zielgruppe und dokumentierten Stand.
-2. **System verstehen:** [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md) enthält die technischen
-   Angaben zum Aufbau und zum Betrieb.
-3. **Vorfall nachvollziehen:** [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md) trennt
-   Beobachtungen, Gerätebefehle, Schlussfolgerungen und offene Fragen. Der
+2. **System verstehen:** [20261204_001_Systembeschreibung.md](20261204_001_Systembeschreibung.md)
+   enthält die technischen Angaben zum Aufbau und zum Betrieb.
+3. **Vorfall nachvollziehen:** [20261204_003_Berichte_Vorfall-01.md](20261204_003_Berichte_Vorfall-01.md)
+   trennt Beobachtungen, Gerätebefehle, Schlussfolgerungen und offene Fragen. Der
    [tatsächliche Protokollauszug des Controllers C1](20261204_003_Berichte_Vorfall-01.md#5-protokollauszug-des-controllers-c1)
    steht dort unverändert im Codeblock.
-4. **Entscheid prüfen:** [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md) begründet die
-   gewählte Wetterregel und benennt ihre Grenzen.
+4. **Entscheid prüfen:** [20261204_004_Entscheidungen_ADR-001.md](20261204_004_Entscheidungen_ADR-001.md)
+   begründet die gewählte Wetterregel und benennt ihre Grenzen.
+5. **Prüfen vor der Abgabe:** [20261204_005_Aufgabe_Selbstkontrolle.md](20261204_005_Aufgabe_Selbstkontrolle.md)
+   führt die Prüfpunkte aller Aufgaben.
 
 <a id="8-lokal-lesen-und-prüfen"></a>
 ## 8 Lokal lesen und prüfen
 
 - Die Dateien sind reine Textdateien und lassen sich mit jedem Texteditor öffnen.
-- Für die Vorschau eignet sich ein Markdown-fähiger Editor, zum Beispiel Visual Studio Code mit
-  der Vorschau-Umschaltung.
+- Für die Vorschau eignet sich ein Markdown-fähiger Editor, zum Beispiel Visual Studio Code mit der
+  Vorschau-Umschaltung.
 - Die Verlinkung zwischen den Dateien ist relativ aufgebaut. Sie funktioniert nur, wenn alle fünf
   Dateien im gleichen Ordner liegen.
 - Kontrolle vor der Abgabe: jeden relativen Link in der Vorschau anklicken.
@@ -94,13 +108,12 @@ Anlagenzustand und die getroffenen Entscheide nachvollziehen müssen.
 <a id="9-abschluss-abend-1--repository-und-abgabe"></a>
 ## 9 Abschluss Abend 1 — Repository und Abgabe
 
-> **Status:** lokales Repository mit Remote `origin` vorhanden, erster Commit erfolgt. Offen sind
-> die öffentliche Freigabe und der Eintrag der Abgabe-URL. Die Schritte und Befehle sind aus dem
-> Arbeitsauftrag übernommen.
+> **Status:** Das Repository ist öffentlich erreichbar, alle Commits sind gepusht. Offen ist nur der
+> Eintrag der Abgabe-URL.
 
-1. **Repository erstellen.** Bevorzugt auf GitHub (github.com), alternativ auf GitLab
-   (gitlab.com), zum Beispiel mit dem Namen `gardencenter-markdown`. Leer anlegen, ohne
-   automatisch erzeugte README, `.gitignore` oder Lizenz.
+1. **Repository erstellen.** Bevorzugt auf GitHub (github.com), alternativ auf GitLab (gitlab.com),
+   zum Beispiel mit dem Namen `gardencenter-markdown`. Leer anlegen, ohne automatisch erzeugte
+   README, `.gitignore` oder Lizenz.
 
 2. **Repository klonen.** Clone-URL kopieren, `REPOSITORY-URL` ersetzen:
 
@@ -149,26 +162,29 @@ Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
 <a id="10-offene-punkte"></a>
 ## 10 Offene Punkte
 
-- Alle drei Unterlagen fehlen noch: «Ausgangslage — Systembeschreibung des Gartencenters,
-  Aussenbereich 1», «Regenvorfall» und «Vorgaben für die Wetterregel». Ohne sie bleiben die
-  Abschnitte in den drei Dokumenten leer.
-- Die Kennungen der Bestandteile (insbesondere des Controllers C1) sind aus der Ausgangslage zu
-  übernehmen, nicht zu erfinden.
-- Die Zusammenfassung oben wird erst nach dem Füllen der Systembeschreibung aussagekräftig.
+- Die Wirkung der Wetterregel ist nicht gemessen: ob sie Wasser spart oder Pflanzen schützt, ist
+  offen.
+- Die Vorfallnotiz nennt weder Regenmenge noch Wassermenge; ein Pflanzenschaden wurde nicht
+  untersucht.
+- Die Kästchen in `20261204_005_Aufgabe_Selbstkontrolle.md` sind zu prüfen und abzuhaken.
+- Die URL der Repository-Startseite ist in das Abgabedokument einzutragen.
 
 <a id="11-hinweis-zur-form"></a>
 ## 11 Hinweis zur Form
 
 Der Arbeitsauftrag verlangt relative Links zwischen README, Systembeschreibung, Bericht und ADR.
-Diese Vorgabe steht in Spannung zur internen Regel «keine Verweise und Links in Dokumenten».
-Hier gilt der Arbeitsauftrag, weil die Verlinkung Teil der Bewertung ist.
+Diese Vorgabe steht in Spannung zur internen Regel «keine Verweise und Links in Dokumenten». Hier
+gilt der Arbeitsauftrag, weil die Verlinkung Teil der Bewertung ist.
 
-Die Dateien tragen neu ein Datumspräfix (`JJJJMMTT_NNN_Bezeichnung.md`). Der Arbeitsauftrag nennt
-sie ohne Präfix (`README.md`, `systembeschreibung.md`, `berichte/vorfall-01.md`,
-`entscheidungen/ADR-001.md`). Zuordnung und Inhalt sind unverändert; die schlichte `README.md` im
-gleichen Ordner verweist auf `README.md`.
+Die Dokumente tragen ein Datumspräfix (`JJJJMMTT_NNN_Bezeichnung.md`). Der Arbeitsauftrag nennt sie
+ohne Präfix (`README.md`, `systembeschreibung.md`, `berichte/vorfall-01.md`,
+`entscheidungen/ADR-001.md`). Zuordnung und Inhalt sind unverändert; `README.md` bleibt als Einstieg
+ohne Präfix.
 
 <a id="12-quellen"></a>
 ## 12 Quellen
 
+- «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026.
+- «Vorgangsnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026.
+- «Vorgaben für die Wetterregel — Entscheidungsrahmen 01», 21. Oktober 2026.
 - Arbeitsauftrag Abend 1 Markdown: «Bewässerung im Gartencenter», 04. Dezember 2026.
