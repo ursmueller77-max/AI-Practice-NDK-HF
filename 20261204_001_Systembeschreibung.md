@@ -21,9 +21,10 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.6 | 2026-12-10 | Vermerk bei fehlenden Wetterangaben der verantwortlichen Person zugeordnet. |
 | 1.5 | 2026-12-10 | Verschiebung nur beim Abendlauf zugelassen; Morgenlauf bleibt auf 06:00 Uhr. |
 | 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
-| 1.3 | 2026-12-10 | Inhalt aus den Unterlagen ergänzt: Zweck, Bestandteile, Wasserweg, Automatik, Wetteranbindung, Protokolle, Daten und Grenzen. |
+
 
 
 <a id="2-status"></a>
@@ -127,8 +128,8 @@ Der Controller (C1) berücksichtigt diese Angaben bei den geplanten Läufen nach
 - **Kein Regen beobachtet, Schauer für die kommende Stunde vorhergesagt:** Der Lauf um 18:00 Uhr wird
   einmal um eine Stunde auf 19:00 Uhr verschoben und dann ausgeführt. Der Lauf um 06:00 Uhr findet
   zum geplanten Termin statt.
-- **Angabe fehlt oder ist ungültig:** Der Lauf findet zum geplanten Termin statt. Der Vorfall wird im
-  Betriebsjournal vermerkt.
+- **Angabe fehlt oder ist ungültig:** Der Lauf findet zum geplanten Termin statt. Die verantwortliche
+  Person vermerkt den Ausfall bei der nächsten Begehung im Betriebsjournal.
 
 Unverändert bleiben die beiden festen Termine (06:00 und 18:00 Uhr), der Wasserweg von W1 über V1 zur
 Düsengruppe (D1) und die Handtaste. Zusätzliche automatische Läufe zwischen 06:00 Uhr und 18:00 Uhr

@@ -18,9 +18,10 @@
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.7 | 2026-12-10 | Vermerk bei fehlenden Wetterangaben der verantwortlichen Person zugeordnet. |
 | 1.6 | 2026-12-10 | Verschiebung nur beim Abendlauf zugelassen; Morgenlauf bleibt auf 06:00 Uhr. |
 | 1.5 | 2026-12-10 | Zitierfehler korrigiert: Unterlage heisst Vorfallnotiz 01. |
-| 1.4 | 2026-12-10 | Relative Links gemäss Arbeitsauftrag wiederhergestellt. |
+
 
 
 <a id="2-status"></a>
@@ -95,6 +96,11 @@ Gewählt wird **Möglichkeit A**. Ab dem 21. Oktober 2026 gilt für den Aussenbe
    zwischen 06:00 und 18:00 Uhr läge.
 3. Fehlt eine Wetterangabe oder ist sie ungültig, findet der Lauf zum geplanten Termin statt. Der
    Ausfall der Angabe wird im Betriebsjournal vermerkt.
+
+**Vermerk bei fehlenden Angaben:** Können die Wetterangaben nicht gelesen werden, trägt die
+verantwortliche Person den Ausfall bei der nächsten Begehung ins Betriebsjournal ein, mit Datum,
+geplantem Termin und der Angabe «fehlend» oder «ungültig». Der Controller kann diesen Vermerk nicht
+erzeugen, weil das Geräteprotokoll keine Wetterangaben enthält.
 
 **Eingriff durch eine Person:** Eine verantwortliche Person greift ein, wenn zwei geplante Termine
 hintereinander ohne gültige Wetterangabe verstrichen sind oder wenn Töpfe bei einer Begehung trocken
