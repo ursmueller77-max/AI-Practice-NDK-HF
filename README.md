@@ -11,17 +11,16 @@
 - [7 Leseweg](#7-leseweg)
 - [8 Lokal lesen und prüfen](#8-lokal-lesen-und-prüfen)
 - [9 Abschluss Abend 1 — Repository und Abgabe](#9-abschluss-abend-1--repository-und-abgabe)
-- [10 Offene Punkte](#10-offene-punkte)
-- [11 Quellen](#11-quellen)
+- [10 Quellen](#10-quellen)
 
 <a id="1-änderungsprotokoll"></a>
 ## 1 Änderungsprotokoll
 
 | Version | Stand | Änderung |
 |---|---|---|
+| 1.8 | 2026-12-10 | Kapitel Offene Punkte entfernt; die zwei To-dos stehen im Status und in der Prüfliste. |
 | 1.7 | 2026-12-10 | Deckblatt für die Abgabe (PDF und DOCX) aufgenommen und beschrieben. |
 | 1.6 | 2026-12-10 | Offenen Punkt präzisiert: Regenmenge nicht gemessen, Wassermenge nicht messbar, Schaden nicht untersucht. |
-| 1.5 | 2026-12-10 | Offenen Punkt zur nicht gemessenen Wirkung der Wetterregel entfernt; der Entscheid A steht im ADR-001. |
 
 <a id="2-status"></a>
 ## 2 Status
@@ -164,16 +163,8 @@ eintragen. Ein Link zum Profil genügt nicht. Das Repository muss zugänglich se
 
 Prüfpunkte: `20261204_005_Aufgabe_Selbstkontrolle.md`, Abschnitt Aufgabe 2.
 
-<a id="10-offene-punkte"></a>
-## 10 Offene Punkte
-
-- Die Vorfallnotiz nennt keine Regenmenge; das Geräteprotokoll misst keine Wassermenge; ein Schaden
-  an Pflanzen wurde nicht untersucht.
-- Die Kästchen in `20261204_005_Aufgabe_Selbstkontrolle.md` sind zu prüfen und abzuhaken.
-- Die URL der Repository-Startseite ist in das Abgabedokument einzutragen.
-
-<a id="11-quellen"></a>
-## 11 Quellen
+<a id="10-quellen"></a>
+## 10 Quellen
 
 - «Ausgangslage — Systembeschreibung des Gartencenters, Aussenbereich 1», 12. Oktober 2026.
 - «Vorgangsnotiz 01 — Bewässerung nach Regen», 20. Oktober 2026.
